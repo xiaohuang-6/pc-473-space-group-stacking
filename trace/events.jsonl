@@ -1,0 +1,20 @@
+{"event":"session_start","schema":"pc-trace/1","problem":"PC-473","title":"Stacking groups of interacting three-dimensional crystalline superconductors","redacted":true}
+{"event":"prior_work_audit","source":"OpenRSI-Foundation/physics-commons#3879","grade":"B","coverage":"86/230","remaining":"144/230"}
+{"event":"literature_download","ids":["2512.25069","2310.19058","2204.13558","2102.02941","2411.19287","1803.08147","1604.06527","1401.2581","1110.1879","0901.2686","2304.01827","2411.19268"],"stored_outside_repo":true}
+{"event":"visual_pdf_inspection","files":["2512.25069.pdf pp.4-7,18-21","2310.19058.pdf pp.2-4","2204.13558.pdf pp.4-5","2102.02941.pdf pp.2-3"]}
+{"event":"bug_catch","id":"B01","component":"sg_hall_230.py","summary":"ITVB underscore origin shift (0_0_4) and regex quote escape fixed; 230/230 primitive-integral verified"}
+{"event":"bug_catch","id":"B02","component":"wall_engine.py","summary":"Empty 0x0 fmpz_mat guard for C_1 and early d_parts[k] init fixed"}
+{"event":"bug_catch","id":"B03","component":"cohom_a1_engine.py","summary":"Thom Adem check caught idx vs (1<<idx) in mat_vec_f2 on SG 10 P2/m"}
+{"event":"bug_catch","id":"B04","component":"solve_all_142.py","summary":"Howell mod 2^{e+1} 2*rv span assertion fixed; cross-checked against flint SNF quotient order"}
+{"event":"bug_catch","id":"B05","component":"solve_all_142.py","summary":"SG 149 ord_kc assertion caught missing y_j coboundary term in M_kc; fixed via exact solve_over_z_batch"}
+{"event":"bug_catch","id":"B06","component":"wall_cubic.py","summary":"build_v4_s_f2 elif->if restored eps_1(v_1 e_0)=1 SDR term"}
+{"event":"bug_catch","id":"B07","component":"solve_cubic_sylow2.py","summary":"Replaced slow Delta_1 on Wall(S_4) with exact Sylow-2 Transfer Theorem pullback along odd-index-3 inclusion"}
+{"event":"bug_catch","id":"B08","component":"audit_literature.py","summary":"Z_4^2=16 parser revealed 3 additional 2512.25069 Table I arithmetic errors: SG 82, 83, 85"}
+{"event":"bug_catch","id":"B09","component":"cpp/verify_pc473.cpp","summary":"ASan caught vector reallocation UAF on prev_degs ref in compute_ext_a1; fixed to value copy"}
+{"event":"bug_catch","id":"B10","component":"tests/tamper_suite.py","summary":"T12 switched from origin shift (1/3,0,0) to non-integral screw (0,0,1/3)"}
+{"event":"verification","sympy_arb80":"PASS","cpp17_werror":"PASS","tamper_suite":"34/34 PASS"}
+{"event":"bug_catch","id":"B11","component":"fast_oh_solver.py","summary":"Saved ORIG_SNF to avoid RecursionError on residuals >= 80x80"}
+{"event":"bug_catch","id":"B12","component":"fast_oh_solver.py","summary":"Fixed off-by-one rank index in fast_twisted_integral_cohomology; verified 30/30 random and 4/4 direct SNF"}
+{"event":"bug_catch","id":"B13","component":"fast_oh_cf.py","summary":"Replaced sympy SNF hang on O_h dim_cf>=1 with exact M_CF_raw theorem + FLINT hnf(transform=True)"}
+{"event":"bug_catch","id":"B14","component":"solve_230_idx2.py","summary":"Solved SG 230 Ia-3d in 87.99s via T_h+O index-2 pullback (C_2^3, matching Table II)"}
+{"event":"bug_catch","id":"B15","component":"solve_228_d4h_idx2.py","summary":"Basis-independent V_4 centralizer (==5) + parallel D_{4h} index-2 pullback gave full rank [2,4,5,4,5] on SG 228"}

@@ -1,0 +1,226 @@
+{
+  "C_{1}": {
+    "spinless_G": "\\mathbb{Z}_{1}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "C_{i}=S_{2}": {
+    "spinless_G": "\\mathbb{Z}_{1}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "C_{2}": {
+    "spinless_G": "\\mathbb{Z}_{1}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "C_{s}=C_{1h}": {
+    "spinless_G": "\\mathbb{Z}_{16}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "C_{2h}": {
+    "spinless_G": "\\mathbb{Z}_{8}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "D_{2}=V": {
+    "spinless_G": "\\mathbb{Z}_{1}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{2}^{2}",
+    "spin12_G": "\\mathbb{Z}_{2}^{2}"
+  },
+  "C_{2v}": {
+    "spinless_G": "\\mathbb{Z}_{2}^{3}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "D_{2h}=V_{h}": {
+    "spinless_G": "\\mathbb{Z}_{2}^{5}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{2}^{3}",
+    "spin12_G": "\\mathbb{Z}_{2}^{3}"
+  },
+  "C_{4}": {
+    "spinless_G": "\\mathbb{Z}_{1}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "S_{4}": {
+    "spinless_G": "\\mathbb{Z}_{2}^{2}",
+    "spin12_2D": "\\mathbb{Z}_{2}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{2}",
+    "spin12_G": "\\mathbb{Z}_{2}^{2}"
+  },
+  "C_{4h}": {
+    "spinless_G": "\\mathbb{Z}_{8}\\times\\mathbb{Z}_{2}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{2}",
+    "spin12_G": "\\mathbb{Z}_{2}"
+  },
+  "D_{4}": {
+    "spinless_G": "\\mathbb{Z}_{2}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{2}^{2}",
+    "spin12_G": "\\mathbb{Z}_{2}^{2}"
+  },
+  "C_{4v}": {
+    "spinless_G": "\\mathbb{Z}_{2}^{4}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "D_{2d}=V_{d}": {
+    "spinless_G": "\\mathbb{Z}_{2}^{3}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{2}",
+    "spin12_G": "\\mathbb{Z}_{2}"
+  },
+  "D_{4h}": {
+    "spinless_G": "\\mathbb{Z}_{2}^{6}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{2}^{3}",
+    "spin12_G": "\\mathbb{Z}_{2}^{3}"
+  },
+  "C_{3}": {
+    "spinless_G": "\\mathbb{Z}_{1}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "S_{6}": {
+    "spinless_G": "\\mathbb{Z}_{1}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "D_{3}": {
+    "spinless_G": "\\mathbb{Z}_{1}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "C_{3v}": {
+    "spinless_G": "\\mathbb{Z}_{16}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "D_{3d}": {
+    "spinless_G": "\\mathbb{Z}_{2}^{3}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "C_{6}": {
+    "spinless_G": "\\mathbb{Z}_{1}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "C_{3h}": {
+    "spinless_G": "\\mathbb{Z}_{8}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "C_{6h}": {
+    "spinless_G": "\\mathbb{Z}_{8}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "D_{6}": {
+    "spinless_G": "\\mathbb{Z}_{1}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{2}^{2}",
+    "spin12_G": "\\mathbb{Z}_{2}^{2}"
+  },
+  "C_{6v}": {
+    "spinless_G": "\\mathbb{Z}_{2}^{3}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "D_{3h}": {
+    "spinless_G": "\\mathbb{Z}_{2}^{3}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "D_{6h}": {
+    "spinless_G": "\\mathbb{Z}_{2}^{5}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{2}^{3}",
+    "spin12_G": "\\mathbb{Z}_{2}^{3}"
+  },
+  "T": {
+    "spinless_G": "\\mathbb{Z}_{1}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "T_{h}": {
+    "spinless_G": "\\mathbb{Z}_{2}^{3}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{2}",
+    "spin12_G": "\\mathbb{Z}_{2}"
+  },
+  "T_{d}": {
+    "spinless_G": "\\mathbb{Z}_{2}^{3}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{1}",
+    "spin12_G": "\\mathbb{Z}_{1}"
+  },
+  "O": {
+    "spinless_G": "\\mathbb{Z}_{2}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{2}",
+    "spin12_G": "\\mathbb{Z}_{2}"
+  },
+  "O_{h}": {
+    "spinless_G": "\\mathbb{Z}_{2}^{5}",
+    "spin12_2D": "\\mathbb{Z}_{1}",
+    "spin12_1D": "\\mathbb{Z}_{1}",
+    "spin12_0D": "\\mathbb{Z}_{2}^{2}",
+    "spin12_G": "\\mathbb{Z}_{2}^{2}"
+  }
+}

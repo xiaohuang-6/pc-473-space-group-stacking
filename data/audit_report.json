@@ -1,0 +1,883 @@
+{
+  "checked_by_calculation": [
+    {
+      "id": "AUD-01",
+      "source": "arXiv:2512.25069v1 Tables I-II (PDF pp. 6-7)",
+      "method": "checked_by_calculation",
+      "quantity": "Blank rows in published classification table (footnote a)",
+      "computed": [
+        210,
+        219,
+        228
+      ],
+      "expected_count": 3,
+      "flagged": true,
+      "detail": [
+        {
+          "no": 210,
+          "hm": "F4132"
+        },
+        {
+          "no": 219,
+          "hm": "F4\u00af3c"
+        },
+        {
+          "no": 228,
+          "hm": "Fd3\u00afc"
+        }
+      ]
+    },
+    {
+      "id": "AUD-02",
+      "source": "arXiv:2512.25069v1 Tables I-II (PDF pp. 6-7)",
+      "method": "checked_by_calculation",
+      "quantity": "Rows where |E_2D|*|E_1D|*|E_0D|*|E_b| != printed Total",
+      "computed": [
+        22,
+        27,
+        31,
+        37,
+        58,
+        63,
+        82,
+        83,
+        85,
+        127,
+        133,
+        142
+      ],
+      "count": 12,
+      "flagged": true,
+      "detail": [
+        {
+          "no": 22,
+          "hm": "F222",
+          "layer_z": 0,
+          "layer_tor": 512,
+          "printed_z": 0,
+          "printed_tor": 1024,
+          "raw": {
+            "hm": "F222",
+            "E2D": "\u21241",
+            "E1D": "\u21242",
+            "E0D": "\u21241",
+            "Eb": "\u212428",
+            "Total": "1024"
+          }
+        },
+        {
+          "no": 27,
+          "hm": "Pcc2",
+          "layer_z": 0,
+          "layer_tor": 16,
+          "printed_z": 0,
+          "printed_tor": 8,
+          "raw": {
+            "hm": "Pcc2",
+            "E2D": "\u21241",
+            "E1D": "\u212423",
+            "E0D": "\u21242",
+            "Eb": "\u21241",
+            "Total": "8"
+          }
+        },
+        {
+          "no": 31,
+          "hm": "Pmn21",
+          "layer_z": 0,
+          "layer_tor": 8,
+          "printed_z": 0,
+          "printed_tor": 64,
+          "raw": {
+            "hm": "Pmn21",
+            "E2D": "\u21241",
+            "E1D": "\u21242",
+            "E0D": "\u21242",
+            "Eb": "\u21242",
+            "Total": "64"
+          }
+        },
+        {
+          "no": 37,
+          "hm": "Ccc2",
+          "layer_z": 0,
+          "layer_tor": 32,
+          "printed_z": 0,
+          "printed_tor": 16,
+          "raw": {
+            "hm": "Ccc2",
+            "E2D": "\u21241",
+            "E1D": "\u212422",
+            "E0D": "\u212422",
+            "Eb": "\u21242",
+            "Total": "16"
+          }
+        },
+        {
+          "no": 58,
+          "hm": "Pnnm",
+          "layer_z": 0,
+          "layer_tor": 64,
+          "printed_z": 0,
+          "printed_tor": 16,
+          "raw": {
+            "hm": "Pnnm",
+            "E2D": "\u21241",
+            "E1D": "\u21241",
+            "E0D": "\u212423",
+            "Eb": "\u212423",
+            "Total": "16"
+          }
+        },
+        {
+          "no": 63,
+          "hm": "Cmcm",
+          "layer_z": 0,
+          "layer_tor": 16,
+          "printed_z": 0,
+          "printed_tor": 8,
+          "raw": {
+            "hm": "Cmcm",
+            "E2D": "\u21241",
+            "E1D": "\u21241",
+            "E0D": "\u21242",
+            "Eb": "\u212423",
+            "Total": "8"
+          }
+        },
+        {
+          "no": 82,
+          "hm": "I4\u00af",
+          "layer_z": 1,
+          "layer_tor": 1024,
+          "printed_z": 1,
+          "printed_tor": 256,
+          "raw": {
+            "hm": "I4\u00af",
+            "E2D": "\u21242\u00d7\u2124",
+            "E1D": "\u21242",
+            "E0D": "\u212424",
+            "Eb": "\u212442",
+            "Total": "256\u00d7\u2124"
+          }
+        },
+        {
+          "no": 83,
+          "hm": "P4/m",
+          "layer_z": 1,
+          "layer_tor": 8192,
+          "printed_z": 1,
+          "printed_tor": 2048,
+          "raw": {
+            "hm": "P4/m",
+            "E2D": "\u2124",
+            "E1D": "\u21241",
+            "E0D": "\u212425",
+            "Eb": "\u212424\u00d7\u212442",
+            "Total": "2048\u00d7\u2124"
+          }
+        },
+        {
+          "no": 85,
+          "hm": "P4/n",
+          "layer_z": 1,
+          "layer_tor": 256,
+          "printed_z": 1,
+          "printed_tor": 64,
+          "raw": {
+            "hm": "P4/n",
+            "E2D": "\u2124",
+            "E1D": "\u21242",
+            "E0D": "\u212423",
+            "Eb": "\u212442",
+            "Total": "64\u00d7\u2124"
+          }
+        },
+        {
+          "no": 127,
+          "hm": "P4/mbm",
+          "layer_z": 0,
+          "layer_tor": 2048,
+          "printed_z": 0,
+          "printed_tor": 1024,
+          "raw": {
+            "hm": "P4/mbm",
+            "E2D": "\u21241",
+            "E1D": "\u21241",
+            "E0D": "\u212422",
+            "Eb": "\u212427\u00d7\u21244",
+            "Total": "1024"
+          }
+        },
+        {
+          "no": 133,
+          "hm": "P42/nbc",
+          "layer_z": 0,
+          "layer_tor": 128,
+          "printed_z": 0,
+          "printed_tor": 64,
+          "raw": {
+            "hm": "P42/nbc",
+            "E2D": "\u21241",
+            "E1D": "\u21241",
+            "E0D": "\u21242",
+            "Eb": "\u212426",
+            "Total": "64"
+          }
+        },
+        {
+          "no": 142,
+          "hm": "I41/acd",
+          "layer_z": 0,
+          "layer_tor": 16,
+          "printed_z": 1,
+          "printed_tor": 16,
+          "raw": {
+            "hm": "I41/acd",
+            "E2D": "\u21241",
+            "E1D": "\u21242",
+            "E0D": "\u21242",
+            "Eb": "\u212422",
+            "Total": "16\u00d7\u2124"
+          }
+        }
+      ]
+    },
+    {
+      "id": "AUD-03",
+      "source": "arXiv:2512.25069v1 Table I (PDF p. 6)",
+      "method": "checked_by_calculation",
+      "quantity": "Typography check (plain Z vs blackboard-bold)",
+      "computed": [
+        68
+      ],
+      "flagged": true,
+      "detail": [
+        {
+          "no": 68,
+          "hm": "Ccca",
+          "E0D": "Z1",
+          "note": "plain Z instead of blackboard-bold"
+        }
+      ]
+    },
+    {
+      "id": "AUD-04",
+      "source": "arXiv:2310.19058v2 Table I (PDF p. 4)",
+      "method": "checked_by_calculation",
+      "quantity": "Arithmetic |KC|*|CF|*|B| == |Extension| across all 17 wallpaper groups",
+      "computed_mismatches": [],
+      "count_checked": 17,
+      "flagged": false
+    },
+    {
+      "id": "AUD-05",
+      "source": "arXiv:2204.13558v2 Table I (PDF p. 4)",
+      "method": "checked_by_calculation",
+      "quantity": "Arithmetic |E_2D|*|E_1D|*|E_0D| == |G_{1/2}| across all 32 3D point groups",
+      "computed_mismatches": [],
+      "count_checked": 32,
+      "flagged": false
+    },
+    {
+      "id": "AUD-06",
+      "source": "arXiv:2512.25069v1 Tables I-II vs our exact Wall+Postnikov computation",
+      "method": "checked_by_calculation",
+      "quantity": "Exact layer-by-layer (z, ch_tors, KC, CF, B) comparison across computed non-blank rows",
+      "exact_layer_matches": 184,
+      "chiral_torsion_discrepancies": [
+        7,
+        9,
+        27,
+        29,
+        30,
+        32,
+        33,
+        34,
+        37,
+        41,
+        43,
+        45,
+        103,
+        104,
+        106,
+        110,
+        112,
+        114,
+        116,
+        117,
+        118,
+        120,
+        122,
+        158,
+        159,
+        161,
+        184,
+        218,
+        220
+      ],
+      "non_chiral_layer_discrepancies": [
+        {
+          "no": 1,
+          "hm": "P_1",
+          "ours": {
+            "z": 3,
+            "ch_t": 1,
+            "KC": 8,
+            "CF": 2,
+            "B": 1
+          },
+          "printed": {
+            "z": 3,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 8,
+            "B": 2
+          }
+        },
+        {
+          "no": 17,
+          "hm": "P_2_2_21",
+          "ours": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 8,
+            "CF": 16,
+            "B": 16
+          },
+          "printed": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 2,
+            "CF": 16,
+            "B": 16
+          }
+        },
+        {
+          "no": 55,
+          "hm": "P_b_a_m",
+          "ours": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 8,
+            "B": 16
+          },
+          "printed": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 8,
+            "B": 8
+          }
+        },
+        {
+          "no": 72,
+          "hm": "I_b_a_m",
+          "ours": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 2,
+            "B": 32
+          },
+          "printed": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 2,
+            "B": 16
+          }
+        },
+        {
+          "no": 75,
+          "hm": "P_4",
+          "ours": {
+            "z": 1,
+            "ch_t": 1,
+            "KC": 4,
+            "CF": 8,
+            "B": 32
+          },
+          "printed": {
+            "z": 1,
+            "ch_t": 1,
+            "KC": 4,
+            "CF": 4,
+            "B": 32
+          }
+        },
+        {
+          "no": 83,
+          "hm": "P_4/m",
+          "ours": {
+            "z": 1,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 32,
+            "B": 512
+          },
+          "printed": {
+            "z": 1,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 32,
+            "B": 256
+          }
+        },
+        {
+          "no": 87,
+          "hm": "I_4/m",
+          "ours": {
+            "z": 1,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 16,
+            "B": 32
+          },
+          "printed": {
+            "z": 1,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 16,
+            "B": 16
+          }
+        },
+        {
+          "no": 124,
+          "hm": "P_4/m_c_c",
+          "ours": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 4,
+            "B": 256
+          },
+          "printed": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 4,
+            "B": 128
+          }
+        },
+        {
+          "no": 127,
+          "hm": "P_4/m_b_m",
+          "ours": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 4,
+            "B": 1024
+          },
+          "printed": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 4,
+            "B": 512
+          }
+        },
+        {
+          "no": 128,
+          "hm": "P_4/m_n_c",
+          "ours": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 8,
+            "B": 64
+          },
+          "printed": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 8,
+            "B": 32
+          }
+        },
+        {
+          "no": 135,
+          "hm": "P_42/m_b_c",
+          "ours": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 8,
+            "B": 16
+          },
+          "printed": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 8,
+            "B": 8
+          }
+        },
+        {
+          "no": 140,
+          "hm": "I_4/m_c_m",
+          "ours": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 2,
+            "B": 128
+          },
+          "printed": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 2,
+            "B": 64
+          }
+        },
+        {
+          "no": 159,
+          "hm": "P_3_1_c",
+          "ours": {
+            "z": 0,
+            "ch_t": 2,
+            "KC": 2,
+            "CF": 2,
+            "B": 3
+          },
+          "printed": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 2,
+            "CF": 2,
+            "B": 2
+          }
+        },
+        {
+          "no": 176,
+          "hm": "P_63/m",
+          "ours": {
+            "z": 1,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 4,
+            "B": 18
+          },
+          "printed": {
+            "z": 1,
+            "ch_t": 1,
+            "KC": 4,
+            "CF": 1,
+            "B": 18
+          }
+        },
+        {
+          "no": 226,
+          "hm": "F_m_-3_c",
+          "ours": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 2,
+            "B": 16
+          },
+          "printed": {
+            "z": 0,
+            "ch_t": 1,
+            "KC": 1,
+            "CF": 2,
+            "B": 8
+          }
+        }
+      ],
+      "total_order_discrepancies_count": 49,
+      "flagged": true
+    },
+    {
+      "id": "AUD-07",
+      "source": "arXiv:2310.19058v2 Table I vs W x Z 3D space groups",
+      "method": "checked_by_calculation",
+      "quantity": "Direct-summand order divisibility |3D(W)| divides |3D(W x Z)_tors|",
+      "checks": [
+        {
+          "sg": 1,
+          "wp": "p1",
+          "wp_3d_order": 8,
+          "sg_tor_order": 16,
+          "divides": true
+        },
+        {
+          "sg": 3,
+          "wp": "p2",
+          "wp_3d_order": 2048,
+          "sg_tor_order": 2048,
+          "divides": true
+        },
+        {
+          "sg": 6,
+          "wp": "p1m1",
+          "wp_3d_order": 32,
+          "sg_tor_order": 32,
+          "divides": true
+        },
+        {
+          "sg": 7,
+          "wp": "p1g1",
+          "wp_3d_order": 8,
+          "sg_tor_order": 32,
+          "divides": true
+        },
+        {
+          "sg": 8,
+          "wp": "c1m1",
+          "wp_3d_order": 8,
+          "sg_tor_order": 8,
+          "divides": true
+        },
+        {
+          "sg": 25,
+          "wp": "p2mm",
+          "wp_3d_order": 256,
+          "sg_tor_order": 256,
+          "divides": true
+        },
+        {
+          "sg": 28,
+          "wp": "p2mg",
+          "wp_3d_order": 256,
+          "sg_tor_order": 256,
+          "divides": true
+        },
+        {
+          "sg": 32,
+          "wp": "p2gg",
+          "wp_3d_order": 64,
+          "sg_tor_order": 128,
+          "divides": true
+        },
+        {
+          "sg": 35,
+          "wp": "c2mm",
+          "wp_3d_order": 128,
+          "sg_tor_order": 128,
+          "divides": true
+        },
+        {
+          "sg": 75,
+          "wp": "p4",
+          "wp_3d_order": 1024,
+          "sg_tor_order": 1024,
+          "divides": true
+        },
+        {
+          "sg": 99,
+          "wp": "p4mm",
+          "wp_3d_order": 64,
+          "sg_tor_order": 64,
+          "divides": true
+        },
+        {
+          "sg": 100,
+          "wp": "p4gm",
+          "wp_3d_order": 64,
+          "sg_tor_order": 64,
+          "divides": true
+        },
+        {
+          "sg": 143,
+          "wp": "p3",
+          "wp_3d_order": 54,
+          "sg_tor_order": 108,
+          "divides": true
+        },
+        {
+          "sg": 156,
+          "wp": "p3m1",
+          "wp_3d_order": 4,
+          "sg_tor_order": 4,
+          "divides": true
+        },
+        {
+          "sg": 157,
+          "wp": "p31m",
+          "wp_3d_order": 12,
+          "sg_tor_order": 12,
+          "divides": true
+        },
+        {
+          "sg": 168,
+          "wp": "p6",
+          "wp_3d_order": 288,
+          "sg_tor_order": 288,
+          "divides": true
+        },
+        {
+          "sg": 183,
+          "wp": "p6mm",
+          "wp_3d_order": 16,
+          "sg_tor_order": 16,
+          "divides": true
+        }
+      ],
+      "failed_sgs": [],
+      "flagged": false
+    },
+    {
+      "id": "AUD-08",
+      "source": "Geometric criterion vs exact Wall/Steenrod ch_C2 survival across computed SGs",
+      "method": "checked_by_calculation",
+      "quantity": "ch_C2 survives iff Gamma is improper with zero inversions and zero true mirrors",
+      "predicted_sgs": [
+        7,
+        9,
+        27,
+        29,
+        30,
+        32,
+        33,
+        34,
+        37,
+        41,
+        43,
+        45,
+        81,
+        82,
+        103,
+        104,
+        106,
+        110,
+        112,
+        114,
+        116,
+        117,
+        118,
+        120,
+        122,
+        158,
+        159,
+        161,
+        184,
+        218,
+        219,
+        220
+      ],
+      "actual_sgs": [
+        7,
+        9,
+        27,
+        29,
+        30,
+        32,
+        33,
+        34,
+        37,
+        41,
+        43,
+        45,
+        81,
+        82,
+        103,
+        104,
+        106,
+        110,
+        112,
+        114,
+        116,
+        117,
+        118,
+        120,
+        122,
+        158,
+        159,
+        161,
+        184,
+        218,
+        219,
+        220
+      ],
+      "mismatches": [],
+      "flagged": false
+    }
+  ],
+  "manual_reading_only": [
+    {
+      "id": "MAN-01",
+      "source": "arXiv:2512.25069v1 Eqs. (12)-(13), p. 5",
+      "method": "manual_reading_only",
+      "note": "Fermionic CEP mapping s_1^{eff} = s_1 + w_1, omega_2^{eff} = omega_2 + w_2 + w_1 u (s_1 + w_1)."
+    },
+    {
+      "id": "MAN-02",
+      "source": "arXiv:2512.25069v1 Sec. V.1.1",
+      "method": "manual_reading_only",
+      "note": "Text typo lists C_{2h} as No. 6-9 instead of No. 10-15; also claims only S_4 (Nos. 81-82) has surviving torsion p+ip."
+    },
+    {
+      "id": "MAN-03",
+      "source": "arXiv:2512.25069v1 Sec. V.1.2",
+      "method": "manual_reading_only",
+      "note": "Text typo states No. 188 KC is Z_2^2 in one sentence and Z_2 in the summary tuple (Table I prints Z_2)."
+    },
+    {
+      "id": "MAN-04",
+      "source": "arXiv:2512.25069v1 Sec. VI",
+      "method": "manual_reading_only",
+      "note": "Explicitly lists stacking group structure as open future work."
+    },
+    {
+      "id": "MAN-05",
+      "source": "arXiv:2102.02941 (Debray 2021)",
+      "method": "manual_reading_only",
+      "note": "Proves fermionic CEP in Freed-Hopkins phase homology ansatz; Adams SS computations for point groups."
+    },
+    {
+      "id": "MAN-06",
+      "source": "arXiv:1604.06527 (Freed-Hopkins 2016/2021)",
+      "method": "manual_reading_only",
+      "note": "Reflection positivity and invertible topological phases via Anderson dual of Thom spectra."
+    },
+    {
+      "id": "MAN-07",
+      "source": "arXiv:1803.08147 (Brumfiel-Morgan 2018)",
+      "method": "manual_reading_only",
+      "note": "Cochain-level product structure for Pontryagin dual of 4D spin bordism."
+    },
+    {
+      "id": "MAN-08",
+      "source": "arXiv:1401.2581 (Heard-Stojanoska 2014)",
+      "method": "manual_reading_only",
+      "note": "K-theory, reality, and duality (Anderson self-duality of KO connecting Sigma KO to Sigma^5 F(MSpin, I_Z))."
+    },
+    {
+      "id": "MAN-09",
+      "source": "arXiv:1110.1879 (Zibrowius 2011)",
+      "method": "manual_reading_only",
+      "note": "Witt Groups of Curves and Surfaces (Remark 3.11 on first KO differentials Sq^2 rho, Sq^2, beta Sq^2)."
+    },
+    {
+      "id": "MAN-10",
+      "source": "arXiv:0901.2686 (Kitaev 2009)",
+      "method": "manual_reading_only",
+      "note": "Periodic table for topological insulators and superconductors (Bott periodicity Omega^6(Z x BO) = Sp/U)."
+    },
+    {
+      "id": "MAN-11",
+      "source": "arXiv:2411.19287 (Lee-Shiozaki-Hsieh 2024)",
+      "method": "manual_reading_only",
+      "note": "Connection between free-fermion and interacting crystalline SPT phases via AHSS."
+    },
+    {
+      "id": "MAN-12",
+      "source": "arXiv:2304.01827 (Shiozaki-Ono, PRB 2026)",
+      "method": "manual_reading_only",
+      "note": "AHSS E_2 pages for 1651 magnetic space groups."
+    },
+    {
+      "id": "MAN-13",
+      "source": "Physics Commons #3879 (PCR-3879, Yu & Qian 2026)",
+      "method": "manual_reading_only",
+      "note": "Prior accepted Grade-B submission evaluating 86/230 space groups (65 proper + 20 glide + P-1)."
+    }
+  ],
+  "n_checked": 8,
+  "n_flagged": 4,
+  "n_manual_only": 13
+}
