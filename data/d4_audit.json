@@ -1,5 +1,6 @@
 {
   "schema": "pc-d4-audit/1",
+  "generator": "scripts/compute_d4_audit.py --all --out data/d4_audit.json",
   "counts": {
     "B4W13_HIT": 4,
     "B4W13_HIT_OPEN_SQ1_NZ": 2,
@@ -25,6 +26,40 @@
     136,
     138
   ],
+  "naturality": {
+    "72": {
+      "label": "72->Pbam(55)",
+      "sub_B_old": 16,
+      "sub_B_new": 8,
+      "hits_active_a": true,
+      "n_hits": 1,
+      "cf_ext_status": "UNRESOLVED_RES_EQ_D4"
+    },
+    "124": {
+      "label": "124->C4h(83)",
+      "sub_B_old": 512,
+      "sub_B_new": 256,
+      "hits_active_a": true,
+      "n_hits": 1,
+      "cf_ext_status": "NOT_TESTED"
+    },
+    "140": {
+      "label": "140->C4h(87)",
+      "sub_B_old": 32,
+      "sub_B_new": 16,
+      "hits_active_a": true,
+      "n_hits": 1,
+      "cf_ext_status": "UNRESOLVED_RES_EQ_D4"
+    },
+    "226": {
+      "label": "226->C4h(87)",
+      "sub_B_old": 32,
+      "sub_B_new": 16,
+      "hits_active_a": true,
+      "n_hits": 1,
+      "cf_ext_status": "NOT_TESTED"
+    }
+  },
   "orientation_reversing": {
     "2": {
       "dim_h1_f2": 4,
@@ -223,7 +258,7 @@
       "dim_ker_d2_1": 3,
       "dim_ker_both": 1,
       "n_sq1_nz": 2,
-      "w1_3_nz": true,
+      "w1_3_nz": false,
       "d4_status": "OPEN_SQ1_NZ",
       "ratio": 1,
       "tor_fb_new": null,
@@ -271,7 +306,7 @@
       "dim_ker_d2_1": 3,
       "dim_ker_both": 1,
       "n_sq1_nz": 2,
-      "w1_3_nz": true,
+      "w1_3_nz": false,
       "d4_status": "OPEN_SQ1_NZ",
       "ratio": 1,
       "tor_fb_new": null,
@@ -742,7 +777,8 @@
       "ratio": 1,
       "tor_fb_new": null,
       "tor_cf_new": null,
-      "nat_subgroup": "Pbam (#55)"
+      "nat_subgroup": "Pbam (#55)",
+      "nat_cf_ext_status": "UNRESOLVED_RES_EQ_D4"
     },
     "73": {
       "dim_h1_f2": 4,
@@ -1207,7 +1243,8 @@
       "ratio": 1,
       "tor_fb_new": null,
       "tor_cf_new": null,
-      "nat_subgroup": "P4/m (#83)"
+      "nat_subgroup": "P4/m (#83)",
+      "nat_cf_ext_status": "NOT_TESTED"
     },
     "125": {
       "dim_h1_f2": 4,
@@ -1445,7 +1482,8 @@
       "ratio": 1,
       "tor_fb_new": null,
       "tor_cf_new": null,
-      "nat_subgroup": "I4/m (#87)"
+      "nat_subgroup": "I4/m (#87)",
+      "nat_cf_ext_status": "UNRESOLVED_RES_EQ_D4"
     },
     "141": {
       "dim_h1_f2": 3,
@@ -2045,7 +2083,8 @@
       "ratio": 1,
       "tor_fb_new": null,
       "tor_cf_new": null,
-      "nat_subgroup": "I4/m (#87)"
+      "nat_subgroup": "I4/m (#87)",
+      "nat_cf_ext_status": "NOT_TESTED"
     },
     "227": {
       "dim_h1_f2": 2,

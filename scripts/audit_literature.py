@@ -349,22 +349,39 @@ def main():
                     if p_eb is not None and our_b != p_eb:
                         b4_mismatch.append({"no": n, "ours_after_d4": our_b, "printed": p_eb})
                 if e.get("d4_status") == "NAT_NONZERO_SQ1_NZ":
-                    ok_nat = (p_eb is not None) and (our_b // 2 == p_eb)
-                    nat_checks.append({"no": n, "pre_d4_B": our_b, "printed_B": p_eb, "nat_subgroup": e.get("nat_subgroup"), "dim_ker_d2_1": e["dim_ker_d2_1"], "matches_div2": ok_nat})
-                    if not ok_nat:
+                    pre_fb2 = r.get("fb_2_d2d3", r["fb_2"])
+                    pre_b = parse_group_order_list(pre_fb2) * parse_group_order_list(r["fb_odd"])
+                    ok_nat = (p_eb is not None) and (pre_b // 2 == p_eb) and (our_b == pre_b // 2)
+                    ok_ub = (r.get("is_upper_bound") is True) if e["dim_ker_d2_1"] > 1 else (r.get("is_upper_bound") is False)
+                    nat_checks.append({
+                        "no": n, "pre_d4_B": pre_b, "post_d4_B_or_UB": our_b, "printed_B": p_eb,
+                        "nat_subgroup": e.get("nat_subgroup"), "dim_ker_d2_1": e["dim_ker_d2_1"],
+                        "is_upper_bound": r.get("is_upper_bound"), "matches_div2": ok_nat, "bound_flag_ok": ok_ub,
+                    })
+                    if not (ok_nat and ok_ub):
                         nat_mismatch.append(n)
+            # Also verify every OPEN_SQ1_NZ (non-PCR-3879) and B4W13_HIT_OPEN_SQ1_NZ row is explicitly marked UPPER_BOUND!
+            ub_mismatch = []
+            for n in ori_rev_nos:
+                r = sg_res[str(n)]
+                if r.get("d4_status") in ("OPEN_SQ1_NZ", "B4W13_HIT_OPEN_SQ1_NZ") and not r.get("in_pcr3879"):
+                    if not (r.get("cert_status") == "UPPER_BOUND_D4_OPEN" and r.get("is_upper_bound") is True
+                            and r.get("ord_fb_bound_type") == "UPPER_BOUND"
+                            and str(r.get("group_str_h0", "")).startswith("<= ")):
+                        ub_mismatch.append(n)
             checked.append({
                 "id": "AUD-09",
                 "source": "AHSS d_4: ker(d_2: H^1(F2)->H^3(F2)) -> F_B across all 165 orientation-reversing SGs",
                 "method": "checked_by_calculation",
-                "quantity": "d_4 coverage (165/165), beta_4*w_1^3 hits match printed E_b, naturality-proved d_4!=0 match pre_d4_B/2",
+                "quantity": "d_4 coverage (165/165), beta_4*w_1^3 hits match printed E_b, naturality-proved d_4!=0 lowered to post-d_4/UB matching pre_d4_B/2, all open Sq^1!=0 rows marked UPPER_BOUND_D4_OPEN",
                 "n_ori_rev": len(ori_rev_nos),
                 "missing": d4_missing,
                 "b4w13_hit_sgs": b4_hits,
                 "b4w13_mismatches": b4_mismatch,
                 "nat_nonzero_checks": nat_checks,
                 "nat_mismatches": nat_mismatch,
-                "flagged": bool(d4_missing or b4_mismatch or nat_mismatch),
+                "upper_bound_flag_mismatches": ub_mismatch,
+                "flagged": bool(d4_missing or b4_mismatch or nat_mismatch or ub_mismatch),
             })
 
     # 6. Manual reading only entries (qualitative citations, conventions, scope)
