@@ -18,7 +18,7 @@ echo "[1/7] Verify manifest.json SHA-256..."
 python3 -B scripts/check_manifest.py
 
 echo "[2/7] Verify -O and PYTHONOPTIMIZE=1 refusal (exit 2)..."
-for sc in scripts/sg_hall_230.py scripts/ext_a1_core.py scripts/audit_literature.py scripts/check_manifest.py scripts/fast_oh_solver.py; do
+for sc in scripts/sg_hall_230.py scripts/ext_a1_core.py scripts/audit_literature.py scripts/check_manifest.py scripts/fast_oh_solver.py scripts/verify_c4h_and_d4.py; do
   set +e
   python3 -O "$sc" >/dev/null 2>&1; rc1=$?
   PYTHONOPTIMIZE=1 python3 "$sc" >/dev/null 2>&1; rc2=$?
@@ -33,9 +33,10 @@ echo "  refusal OK (all exit 2)."
 echo "[3/7] Decode & verify all 230 ITVB space groups in primitive basis..."
 python3 -B scripts/sg_hall_230.py
 
-echo "[4/7] Run A(1) algebra, SymPy exact proofs, and 80-dps Arb convergence..."
+echo "[4/7] Run A(1) algebra, SymPy exact proofs, 80-dps Arb, and C_4h/d_4 verification..."
 python3 -B scripts/ext_a1_core.py
 python3 -B scripts/symbolic_and_arb_proofs.py
+python3 -B scripts/verify_c4h_and_d4.py
 
 echo "[5/7] Run dynamic primary-source literature audit..."
 python3 -B scripts/audit_literature.py

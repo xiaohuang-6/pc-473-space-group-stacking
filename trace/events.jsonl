@@ -18,3 +18,8 @@
 {"event":"bug_catch","id":"B13","component":"fast_oh_cf.py","summary":"Replaced sympy SNF hang on O_h dim_cf>=1 with exact M_CF_raw theorem + FLINT hnf(transform=True)"}
 {"event":"bug_catch","id":"B14","component":"solve_230_idx2.py","summary":"Solved SG 230 Ia-3d in 87.99s via T_h+O index-2 pullback (C_2^3, matching Table II)"}
 {"event":"bug_catch","id":"B15","component":"solve_228_d4h_idx2.py","summary":"Basis-independent V_4 centralizer (==5) + parallel D_{4h} index-2 pullback gave full rank [2,4,5,4,5] on SG 228"}
+{"event":"review_feedback","source":"issuecomment-8215618384","summary":"Requested AHSS d_4 check across orientation-reversing SGs and C_{4h} point-group test (C_4 vs C_2)"}
+{"event":"bug_catch","id":"B16","component":"scripts/verify_c4h_and_d4.py","summary":"Missing AHSS d_4 = beta_tw(beta_4*w_1^2) (mod 2: beta_4*w_1^3) explained all 10/10 factor-of-2 E_b diffs (6 direct hits 55,83,87,127,128,135 + 4 res* naturality 72,124,140,226); all 10 discrepancy claims retracted"}
+{"event":"bug_catch","id":"B17","component":"scripts/build_summary.py","summary":"Removed invalid ker(d_2)-z subtraction and s4_split from resolved_d4; gated PROVED_EXACT strictly on d_4 resolution (139/23/68)"}
+{"event":"bug_catch","id":"B18","component":"scripts/verify_c4h_and_d4.py","summary":"Ext_{A(1)} misses Z_4-Bockstein d_2^{Adams} on C_{4h} (and Nos. 55,83); Gysin S^1->BC_4->CP^inf proves Omega_4^{Pin-}(BC_4)=C_2 and d_4(a)=bt^3 drops C_{4h} C_4->C_2; integral lift-indep verified"}
+{"event":"d4_audit","coverage":"165/165","exact_layer_matches":"190/227","nat_resolved":4,"remaining_nonchiral_diffs":5,"b4_integral_verified":14,"slurm_jobs":["64210615","64210628","64210629","64210655","64210668","64210938","64211191","64211325","64211647"]}

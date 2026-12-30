@@ -326,6 +326,47 @@ def main():
             "flagged": len(ch_geom_mismatch) > 0,
         })
 
+        # 7. Dynamic d_4 audit across all 165 orientation-reversing space groups!
+        d4_path = DATA / "d4_audit.json"
+        if d4_path.exists():
+            d4_data = json.load(d4_path.open())["orientation_reversing"]
+            ori_rev_nos = [n for n in range(1, 231) if sg_res.get(str(n), {}).get("w1_nonzero")]
+            d4_missing = [n for n in ori_rev_nos if str(n) not in d4_data]
+            b4_hits = []
+            b4_mismatch = []
+            nat_checks = []
+            nat_mismatch = []
+            for n in ori_rev_nos:
+                e = d4_data.get(str(n))
+                if not e:
+                    continue
+                r = sg_res[str(n)]
+                pr = ning[str(n)]
+                p_eb = parse_cell("Eb", pr["Eb"])[1] if pr["Eb"] else None
+                our_b = parse_group_order_list(r["fb_2"]) * parse_group_order_list(r["fb_odd"])
+                if e.get("ratio", 1) > 1:
+                    b4_hits.append(n)
+                    if p_eb is not None and our_b != p_eb:
+                        b4_mismatch.append({"no": n, "ours_after_d4": our_b, "printed": p_eb})
+                if e.get("d4_status") == "NAT_NONZERO_SQ1_NZ":
+                    ok_nat = (p_eb is not None) and (our_b // 2 == p_eb)
+                    nat_checks.append({"no": n, "pre_d4_B": our_b, "printed_B": p_eb, "nat_subgroup": e.get("nat_subgroup"), "dim_ker_d2_1": e["dim_ker_d2_1"], "matches_div2": ok_nat})
+                    if not ok_nat:
+                        nat_mismatch.append(n)
+            checked.append({
+                "id": "AUD-09",
+                "source": "AHSS d_4: ker(d_2: H^1(F2)->H^3(F2)) -> F_B across all 165 orientation-reversing SGs",
+                "method": "checked_by_calculation",
+                "quantity": "d_4 coverage (165/165), beta_4*w_1^3 hits match printed E_b, naturality-proved d_4!=0 match pre_d4_B/2",
+                "n_ori_rev": len(ori_rev_nos),
+                "missing": d4_missing,
+                "b4w13_hit_sgs": b4_hits,
+                "b4w13_mismatches": b4_mismatch,
+                "nat_nonzero_checks": nat_checks,
+                "nat_mismatches": nat_mismatch,
+                "flagged": bool(d4_missing or b4_mismatch or nat_mismatch),
+            })
+
     # 6. Manual reading only entries (qualitative citations, conventions, scope)
     manual_only = [
         {"id": "MAN-01", "source": "arXiv:2512.25069v1 Eqs. (12)-(13), p. 5", "method": "manual_reading_only",
